@@ -72,82 +72,37 @@ TelegramMaster предоставляет следующий функциона�
 
 <h2>📦 Установка</h2>
 
-<h3>Windows 🪟</h3>
+Для корректной работы программы рекомендуется использовать **Python 3.12**. Использование виртуального окружения настоятельно рекомендуется, чтобы избежать конфликтов зависимостей.
 
-1. Установка Python 🐍:
+1. **Клонируйте репозиторий:**
+   ```sh
+   git clone https://github.com/pyadrus/TelegramMaster-2.0.git
+   cd TelegramMaster-2.0
+   ```
 
-* Перейдите на официальный сайт Python.
-* Скачайте последнюю стабильную версию Python.
-* Запустите установку и обязательно добавьте Python в переменные среды (PATH).
-* Проверьте установку через командную строку командой:
+2. **Создайте и активируйте виртуальное окружение:**
 
-```sh
-python --version
-```
+   * **Windows:**
+     ```sh
+     python -m venv venv
+     venv\Scripts\activate
+     ```
 
-2. Установка TelegramMaster 🚀:
+   * **macOS / Linux:**
+     ```sh
+     python3 -m venv venv
+     source venv/bin/activate
+     ```
 
-* Клонируйте репозиторий:
+3. **Установите зависимости:**
+   ```sh
+   pip install -r requirements.txt
+   ```
 
-```sh
-https://github.com/pyadrus/TelegramMaster-2.0.git
-```
-
-* Перейдите в папку проекта и установите зависимости:
-
-```sh
-pip install -r requirements.txt
-```
-
-<h3>macOS 🍏</h3>
-
-1. Установка Python:
-
-* Откройте терминал и установите Homebrew 🍺, если его еще нет:
-
-```sh
-/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
-```
-
-* Установите Python 🐍:
-
-```sh
-brew install python
-```
-
-Проверьте установку Python 🐍:
-
-```sh
-python3 --version
-```
-
-2. Установка TelegramMaster 🚀:
-
-* Клонируйте репозиторий и установите зависимости аналогично установке на Windows.
-
-<h3>Linux 🐧</h3>
-
-1. Установка Python 🐍:
-
-* Обновите пакеты и установите Python 🐍:
-
-```sh
-sudo apt update
-sudo apt install python3
-```
-
-Проверьте установку:
-
-```sh
-python3 --version
-
-```
-
-2. Установка TelegramMaster:
-
-* Клонируйте репозиторий и установите зависимости как в предыдущих системах.
-
-<h3>Установка TelegramMaster 2.0</h3>
+4. **Запустите приложение:**
+   ```sh
+   python main.py
+   ```
 
 <hr/> <!-- Горизонтальная линия-->
 

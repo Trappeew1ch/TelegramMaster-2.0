@@ -12,3 +12,4 @@
 !/TODO.md
 /.mypy_cache/
 !/.gigaide/
+__pycache__/
